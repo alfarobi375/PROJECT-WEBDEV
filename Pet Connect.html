@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetCare Connect | Solusi Perawatan Hewan Terpercaya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .service-card:hover { transform: translateY(-10px); transition: all 0.3s ease; }
+        .pricing-card:hover { transform: scale(1.02); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-white text-slate-800">
+
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="flex items-center gap-2">
+                <i class="fas fa-paw text-orange-500 text-2xl"></i>
+                <span class="text-xl font-bold tracking-tighter uppercase">PetCare<span class="text-orange-500">Connect</span></span>
+            </a>
+            <div class="hidden md:flex space-x-8 font-semibold text-sm">
+                <a href="#home" class="hover:text-orange-500 transition">Beranda</a>
+                <a href="#services" class="hover:text-orange-500 transition">Layanan</a>
+                <a href="#pricing" class="hover:text-orange-500 transition">Harga</a>
+                <a href="#testimonials" class="hover:text-orange-500 transition">Testimoni</a>
+                <a href="#booking" class="bg-orange-500 text-white px-6 py-2 rounded-full hover:bg-orange-600 shadow-lg transition">Booking Sekarang</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="relative pt-32 pb-20 px-6">
+        <div class="container mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 text-left">
+                <div class="inline-block bg-orange-100 text-orange-600 px-4 py-1 rounded-full text-xs font-bold mb-4 italic">#1 Pet Solution in Town</div>
+                <h1 class="text-5xl md:text-6xl font-black text-slate-900 leading-tight mb-6">
+                    Berikan Yang <span class="text-orange-500 text-6xl">Terbaik</span> Untuk Hewan Anda.
+                </h1>
+                <p class="text-lg text-slate-600 mb-8 max-w-lg leading-relaxed">
+                    Kami hadir untuk memberikan rasa aman saat Anda tidak bisa mendampingi mereka. Fasilitas premium, pengawasan 24 jam, dan tenaga profesional.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#booking" class="bg-slate-900 text-white px-8 py-4 rounded-2xl font-bold hover:bg-slate-800 hover:shadow-xl transition">Mulai Reservasi</a>
+                    <a href="https://wa.me/6285960154366" target="_blank" class="border border-slate-300 px-8 py-4 rounded-2xl font-bold hover:bg-slate-50 transition flex items-center gap-2">
+                        <i class="fab fa-whatsapp text-green-500 text-xl"></i> Konsultasi Gratis
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 mt-16 md:mt-0 flex justify-center">
+                <div class="w-72 h-72 md:w-96 md:h-96 bg-orange-50 rounded-[3rem] rotate-3 flex items-center justify-center relative border-2 border-orange-100 shadow-2xl">
+                    <i id="pet-icon" class="fas fa-cat text-orange-400 text-[10rem] -rotate-3 transition-all duration-500"></i>
+                    <div class="absolute -top-6 -right-6 bg-white p-5 rounded-2xl shadow-xl border-l-4 border-orange-500 text-center">
+                        <p class="text-xs text-slate-400">We Care For</p>
+                        <p id="pet-name" class="font-bold text-lg text-orange-500 tracking-wider">Cat</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="bg-slate-900 py-12">
+        <div class="container mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-white">
+            <div><p class="text-3xl font-bold text-orange-500">500+</p><p class="text-sm text-slate-400">Hewan Terawat</p></div>
+            <div><p class="text-3xl font-bold text-orange-500">10+</p><p class="text-sm text-slate-400">Tenaga Medis</p></div>
+            <div><p class="text-3xl font-bold text-orange-500">24/7</p><p class="text-sm text-slate-400">CCTV Monitoring</p></div>
+            <div><p class="text-3xl font-bold text-orange-500">100%</p><p class="text-sm text-slate-400">Kepuasan</p></div>
+        </div>
+    </div>
+
+    <section id="pricing" class="py-24 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-black mb-4 uppercase">Daftar Harga Paket</h2>
+            <p class="text-slate-500 mb-16">Pilih paket terbaik sesuai kebutuhan anabul Anda</p>
+            
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <div class="pricing-card border-2 border-slate-100 rounded-[2rem] p-8 flex flex-col justify-between hover:shadow-xl">
+                    <div>
+                        <h4 class="text-xl font-bold mb-2">Basic Grooming</h4>
+                        <div class="text-4xl font-black text-slate-900 mb-6">Rp 85k <span class="text-sm text-slate-400 font-normal">/sesi</span></div>
+                        <ul class="text-left space-y-4 mb-8 text-slate-600">
+                            <li><i class="fas fa-check-circle text-orange-500 mr-2"></i> Mandi Air Hangat</li>
+                            <li><i class="fas fa-check-circle text-orange-500 mr-2"></i> Potong Kuku</li>
+                            <li><i class="fas fa-check-circle text-orange-500 mr-2"></i> Pembersihan Telinga</li>
+                        </ul>
+                    </div>
+                    <button onclick="selectPackage('Grooming')" class="w-full py-3 border-2 border-orange-500 text-orange-500 rounded-xl font-bold hover:bg-orange-500 hover:text-white transition">Pilih Paket</button>
+                </div>
+
+                <div class="pricing-card border-4 border-orange-500 rounded-[2rem] p-8 bg-orange-50/50 flex flex-col justify-between shadow-2xl relative scale-105 z-10">
+                    <div class="absolute -top-5 left-1/2 -translate-x-1/2 bg-orange-500 text-white px-4 py-1 rounded-full text-xs font-bold tracking-widest">PALING POPULER</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2">Luxurious Hotel</h4>
+                        <div class="text-4xl font-black text-slate-900 mb-6">Rp 150k <span class="text-sm text-slate-400 font-normal">/malam</span></div>
+                        <ul class="text-left space-y-4 mb-8 text-slate-700">
+                            <li><i class="fas fa-star text-orange-500 mr-2"></i> Kamar Ber-AC (Private)</li>
+                            <li><i class="fas fa-star text-orange-500 mr-2"></i> Makan Premium 3x Sehari</li>
+                            <li><i class="fas fa-star text-orange-500 mr-2"></i> Update Video via WA</li>
+                            <li><i class="fas fa-star text-orange-500 mr-2"></i> Free Playground Time</li>
+                        </ul>
+                    </div>
+                    <button onclick="selectPackage('Pet Hotel')" class="w-full py-4 bg-orange-500 text-white rounded-xl font-black hover:bg-orange-600 transition shadow-lg">AMBIL PROMO</button>
+                </div>
+
+                <div class="pricing-card border-2 border-slate-100 rounded-[2rem] p-8 flex flex-col justify-between hover:shadow-xl">
+                    <div>
+                        <h4 class="text-xl font-bold mb-2">Check-Up Medis</h4>
+                        <div class="text-4xl font-black text-slate-900 mb-6">Rp 250k <span class="text-sm text-slate-400 font-normal">/visit</span></div>
+                        <ul class="text-left space-y-4 mb-8 text-slate-600">
+                            <li><i class="fas fa-plus-circle text-red-500 mr-2"></i> Konsultasi Dokter</li>
+                            <li><i class="fas fa-plus-circle text-red-500 mr-2"></i> Vaksinasi Tahunan</li>
+                            <li><i class="fas fa-plus-circle text-red-500 mr-2"></i> Pemberian Vitamin</li>
+                            <li><i class="fas fa-plus-circle text-red-500 mr-2"></i> Cek Kutu & Jamur</li>
+                        </ul>
+                    </div>
+                    <button onclick="selectPackage('Check-Up Kesehatan')" class="w-full py-3 border-2 border-slate-900 text-slate-900 rounded-xl font-bold hover:bg-slate-900 hover:text-white transition">Pilih Paket</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-black mb-4 uppercase tracking-tighter text-slate-900">Mengapa Memilih Kami?</h2>
+                <div class="w-20 h-1.5 bg-orange-500 mx-auto rounded-full"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-10 rounded-3xl shadow-sm service-card border border-slate-100">
+                    <i class="fas fa-shield-alt text-4xl text-blue-500 mb-6 block"></i>
+                    <h3 class="text-xl font-bold mb-4">Keamanan Berlapis</h3>
+                    <p class="text-slate-500 leading-relaxed">Dilengkapi dengan CCTV 24 jam dan penjagaan ketat. Anabul Anda aman dalam pengawasan kami.</p>
+                </div>
+                <div class="bg-white p-10 rounded-3xl shadow-sm service-card border border-slate-100">
+                    <i class="fas fa-heart text-4xl text-orange-500 mb-6 block"></i>
+                    <h3 class="text-xl font-bold mb-4">Kasih Sayang Penuh</h3>
+                    <p class="text-slate-500 leading-relaxed">Staf kami adalah pecinta hewan sejati yang akan memberikan perhatian seperti pemiliknya sendiri.</p>
+                </div>
+                <div class="bg-white p-10 rounded-3xl shadow-sm service-card border border-slate-100">
+                    <i class="fas fa-clock text-4xl text-red-500 mb-6 block"></i>
+                    <h3 class="text-xl font-bold mb-4">Layanan Cepat</h3>
+                    <p class="text-slate-500 leading-relaxed">Respon cepat via WhatsApp dan proses reservasi tanpa ribet melalui website kami.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-24 bg-white border-t border-slate-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-12">Apa Kata Pemilik Anabul?</h2>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="p-8 bg-orange-50 rounded-2xl text-left italic relative">
+                    <i class="fas fa-quote-left absolute top-4 right-6 text-orange-200 text-4xl"></i>
+                    <p class="mb-4 text-slate-700 leading-relaxed">"Sangat puas menitipkan kucing di sini. Setiap hari dikirimin video dan fotonya lewat WA. Jadi nggak khawatir lagi pas ditinggal kerja ke luar kota!"</p>
+                    <p class="font-bold text-orange-600">- Sarah Melati</p>
+                </div>
+                <div class="p-8 bg-orange-50 rounded-2xl text-left italic relative">
+                    <i class="fas fa-quote-left absolute top-4 right-6 text-orange-200 text-4xl"></i>
+                    <p class="mb-4 text-slate-700 leading-relaxed">"Grooming-nya rapi banget dan wanginya tahan lama. Stafnya ramah dan beneran sayang sama hewan. Recommended banget!"</p>
+                    <p class="font-bold text-orange-600">- Rizky Ramadhan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="py-24 bg-slate-900 text-white relative overflow-hidden">
+        <div class="container mx-auto px-6 max-w-4xl relative z-10">
+            <div class="bg-white text-slate-800 p-8 md:p-12 rounded-[2.5rem] shadow-2xl">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl font-black mb-2 uppercase italic text-orange-500">Reservasi Sekarang</h2>
+                    <p class="text-slate-500 font-medium">Lengkapi data untuk booking jadwal layanan kami.</p>
+                </div>
+                <form id="reservationForm" class="grid md:grid-cols-2 gap-6">
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold uppercase tracking-wider text-slate-400">Nama Lengkap</label>
+                        <input type="text" id="custName" required class="w-full p-4 bg-slate-50 border rounded-xl outline-orange-500" placeholder="Contoh: Budi Santoso">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold uppercase tracking-wider text-slate-400">Pilih Layanan</label>
+                        <select id="serviceSelect" class="w-full p-4 bg-slate-50 border rounded-xl outline-orange-500 font-semibold">
+                            <option value="Pet Hotel">Luxurious Pet Hotel (Rp 150k)</option>
+                            <option value="Grooming">Grooming & Styling (Rp 85k)</option>
+                            <option value="Check-Up Kesehatan">Check-Up Kesehatan (Rp 250k)</option>
+                        </select>
+                    </div>
+                    <div class="md:col-span-2 space-y-2">
+                        <label class="text-xs font-bold uppercase tracking-wider text-slate-400">Kebutuhan Khusus / Jenis Hewan</label>
+                        <textarea id="notes" rows="3" class="w-full p-4 bg-slate-50 border rounded-xl outline-orange-500" placeholder="Sebutkan jenis hewan dan permintaan khusus lainnya..."></textarea>
+                    </div>
+                    <div class="md:col-span-2">
+                        <button type="submit" class="w-full bg-orange-500 text-white py-5 rounded-xl font-black text-xl hover:bg-orange-600 transition shadow-xl uppercase tracking-widest">
+                            Konfirmasi Via WhatsApp
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-50 py-16 border-t border-slate-200">
+        <div class="container mx-auto px-6 text-center md:text-left">
+            <div class="grid md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-2 mb-6 justify-center md:justify-start">
+                        <i class="fas fa-paw text-orange-500 text-2xl"></i>
+                        <span class="text-xl font-black italic uppercase text-slate-900">PetCare<span class="text-orange-500">Connect</span></span>
+                    </div>
+                    <p class="text-slate-500 leading-relaxed">Memberikan pelayanan bintang lima untuk kenyamanan hewan kesayangan Anda saat Anda tidak berada di rumah.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-6 uppercase tracking-wider text-slate-900">Hubungi Kami</h4>
+                    <ul class="space-y-4 text-slate-600">
+                        <li class="flex items-center gap-3 justify-center md:justify-start"><i class="fas fa-phone text-orange-500 w-5"></i> 0859-6015-4366</li>
+                        <li class="flex items-center gap-3 justify-center md:justify-start"><i class="fas fa-envelope text-orange-500 w-5"></i> care@petcareconnect.com</li>
+                        <li class="flex items-center gap-3 justify-center md:justify-start"><i class="fas fa-map-marker-alt text-orange-500 w-5"></i> Jakarta Selatan, Indonesia</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-6 uppercase tracking-wider text-slate-900">Jam Operasional</h4>
+                    <ul class="space-y-4 text-slate-600">
+                        <li class="flex justify-between border-b border-slate-200 pb-2"><span>Senin - Jumat</span> <span class="font-bold">08:00 - 20:00</span></li>
+                        <li class="flex justify-between"><span>Sabtu - Minggu</span> <span class="font-bold text-orange-500">09:00 - 17:00</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-200 pt-8 text-center text-slate-400 text-sm">
+                <p>&copy; 2025 PetCare Connect. Dibuat untuk Pelayanan Hewan Profesional.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 1. SLIDESHOW ICON & TEKS (ANIMASI HERO)
+        const animals = [
+            { icon: 'fa-cat', name: 'Cat' },
+            { icon: 'fa-dog', name: 'Dog' }, 
+           
+        ];
+        let currentIdx = 0;
+        const iconEl = document.getElementById('pet-icon');
+        const nameEl = document.getElementById('pet-name');
+
+        setInterval(() => {
+            currentIdx = (currentIdx + 1) % animals.length;
+            // Animasi Fade Out
+            iconEl.style.opacity = '0';
+            nameEl.style.opacity = '0';
+            
+            setTimeout(() => {
+                iconEl.className = `fas ${animals[currentIdx].icon} text-orange-400 text-[10rem] -rotate-3 transition-all duration-500`;
+                nameEl.innerText = animals[currentIdx].name;
+                // Animasi Fade In
+                iconEl.style.opacity = '1';
+                nameEl.style.opacity = '1';
+            }, 500);
+        }, 3000);
+
+        // 2. FUNGSI PILIH PAKET (AUTO-SELECT FORM)
+        function selectPackage(val) {
+            document.getElementById('serviceSelect').value = val;
+            document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // 3. WHATSAPP LOGIC
+        document.getElementById('reservationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const nama = document.getElementById('custName').value;
+            const layanan = document.getElementById('serviceSelect').value;
+            const catatan = document.getElementById('notes').value || "Tidak ada catatan khusus";
+            const noWA = "6285960154366"; 
+            const teks = `Halo PetCare Connect! Saya ${nama} ingin melakukan reservasi layanan: ${layanan}.\n\nCatatan Tambahan: ${catatan}.\n\nMohon informasi ketersediaan jadwalnya ya. Terima kasih!`;
+            const linkWA = `https://api.whatsapp.com/send?phone=${noWA}&text=${encodeURIComponent(teks)}`;
+            window.open(linkWA, '_blank');
+        });
+    </script>
+</body>
+</html>
